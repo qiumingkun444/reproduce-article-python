@@ -1,0 +1,7 @@
+interface:
+  display_name: "Article Reproduction Python"
+  short_description: "Recreate article code, figures, tables"
+  default_prompt: "Use $reproduce-article-python to reproduce this article with Python code, key figures, tables, and a WeChat draft."
+
+policy:
+  allow_implicit_invocation: true
